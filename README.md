@@ -1,6 +1,6 @@
 # Hi, I'm David Ajaero 👋
 
-Software Engineering (Co-op) student at the **University of New Brunswick**, Fredericton · Minor in Business Administration · Graduating **June 2027**
+Software Engineering (Co-op) student at the **University of New Brunswick**, Fredericton · Minor in Business Administration · Graduating **June 2028**
 
 🔎 Looking for a **[Summer 2027] software co-op** · Full-stack · Mobile · Systems
 
