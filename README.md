@@ -2,7 +2,7 @@
 
 Software Engineering (Co-op) student at the **University of New Brunswick**, Fredericton · Minor in Business Administration · Graduating **June 2027**
 
-🔎 Looking for a **[TERM, e.g. Summer 2027] software co-op** · Full-stack · Mobile · Systems
+🔎 Looking for a **[Summer 2027] software co-op** · Full-stack · Mobile · Systems
 
 ---
 
